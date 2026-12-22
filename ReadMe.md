@@ -22,6 +22,7 @@ Dallas-Fort Worth · Open to Software Engineering & Data roles (DFW, remote, or 
 
 ## Featured Projects
 
+- **[tollgate](https://github.com/TakshPatel5821/tollgate)** — Security gateway between AI agents and their MCP tools (Python): policies, approval prompts, and an audit log. On the public AgentDojo benchmark, cuts successful prompt-injection attacks from 100% to 12% with a simulated, fully hijacked agent. 30 tests, CI.
 - **[docs-rag](https://github.com/TakshPatel5821/docs-rag)** — Retrieval-augmented QA over SEC 10-K filings with FastAPI + PostgreSQL/pgvector. Built-in eval harness (100% source recall@5, 0.933 MRR), 70 tests.
 - **[Auto-Apply-AI](https://github.com/TakshPatel5821/Auto-Apply-AI)** — Full-stack AI job-application agent (Next.js, PostgreSQL/Prisma, Playwright) with fact-grounded résumé tailoring and human-in-the-loop auto-apply across 13+ ATS platforms. 222 tests, CI.
 - **[datakit](https://github.com/TakshPatel5821/datakit)** — Python library & CLI to load, clean, validate, profile, and chart tabular data, with scheduled YAML pipelines. 60 tests.
