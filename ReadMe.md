@@ -31,6 +31,13 @@ Dallas-Fort Worth · Open to Software Engineering & Data roles (DFW, remote, or 
 
 ---
 
+## Open Source
+
+- **[Langfuse](https://github.com/langfuse/langfuse-python/pull/2261)** — five tests for gaps in how AI agent runs are traced. Under review.
+- **[OpenLLMetry](https://github.com/traceloop/openllmetry/pull/4995)** — a privacy fix: error messages no longer carry user text into traces when content recording is off. Under review.
+
+---
+
 ## Socials
 
 <div align="center">
